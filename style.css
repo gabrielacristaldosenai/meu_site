@@ -1,0 +1,119 @@
+/*Formatação da minha página*/
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #24022d;
+    color: #bf92ca;
+}
+.cabecalho {
+    background-color: #350641;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #bf92ca;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #bf92ca;
+}
+.menu a {
+    color: #bf92ca;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.6s ease;
+}
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.tituloSecao {
+    font-size: 32px;
+    margin-bottom: 5px;
+    color: #9b83a0;
+}
+.subtitulo {
+    color: #9b83a0;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+.gradeFilmes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+.cardFilme {
+    background-color: #350641;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #bf92ca;
+    display: flex;
+    flex-direction: column;
+}
+.cardFilme:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px #a33bbd;
+}
+.poster {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+.conteudoFilme {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+.genero {
+    font-size: 13px;
+    color: #a33bbd;
+    text-decoration: uppercase;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.nomeFilme {
+    font-size: 20px;
+    margin: 5px 0 10px 0;
+}
+.sinopse {
+    font-size: 14px;
+    color: #9b83a0;
+    line-height: 1.1;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+.sessoes {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+.horario {
+    display: inline-block;
+    background-color: #784b84;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-left: 4px;
+    color: #350641;
+    font-weight: bold;
+}
+.botaoComprar {
+    display: block;
+    text-align: center;
+    background-color: #aa7bb5;
+    color: #350641;
+    padding: 12px 0;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.botaoComprar:hover{
+    background-color: #6e4178;
+}
