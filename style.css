@@ -117,3 +117,106 @@ body {
 .botaoComprar:hover{
     background-color: #6e4178;
 }
+.areaInscricao {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+.colunaForm {
+    flex: 1;
+    min-width: 320px;
+    background-color: #50185e;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #763586;
+}
+.colunaMidia {
+    flex: 1;
+    min-width: 320px;
+    display: flex;
+    gap: 20px;
+
+    background-color: #50185e;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #763586;
+}
+.colunaForm label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #b989c4;
+}
+.colunaForm input[type="text"],
+.colunaForm input[type="password"],
+.colunaForm input[type="email"],
+.colunaForm input[type="date"],
+.colunaForm select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: #50185e;
+    border-radius: 5px;
+    color: #c89cd2;
+    font-size: 14px;
+}
+.btnEnviar {
+    background-color: #aa7bb5;
+    color: #350641;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btnEnviar:hover {
+    background-color: #6e4178;
+}
+.btnLimpar {
+    background-color: #aa7bb5;
+    color: #350641;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 10px;
+}
+.btnLimpar:hover {
+    background-color: #6e4178;
+}
+.emBreve {
+    font-size: 16px;
+    display: block;
+    text-align: center;
+    background-color: #aa7bb5;
+    color: #350641;
+    padding: 12px 0;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.tabela {
+    flex: 1;
+    text-align: center;
+    min-width: 750px;
+    background-color: #50185e;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #763586;
+}
+.precosDias {
+    font-size: 28px;
+    margin-bottom: 5px;
+    color: #d000ff;
+}
+.dias {
+    color: #de74f3;
+    font-weight: bold;
+    font-size: 20px;
+}
+.preco {
+    color: #d95ef1;
+    font-weight: bold;
+    font-size: 20px;
+}
